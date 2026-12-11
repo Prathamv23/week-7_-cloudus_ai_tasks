@@ -69,16 +69,4 @@ I would review the data first and make sure sensitive information is not shared 
 
 AI can help write database-related code, but I would take responsibility for protecting user data.
 
-## 5. Buddy Comparison
-
-I will compare my breakdown with my buddy's breakdown.
-
-I will check:
-
-- Whether both breakdowns have clear and small steps.
-- Whether both include database changes and testing.
-- Whether security and permissions are covered.
-- Whether any important step is missing.
-- Which breakdown is easier to understand and give to AI.
-
 **Conclusion:** Breaking a big requirement into small steps makes development easier. It also helps us check AI-generated work at every stage instead of trusting the complete code at once.
